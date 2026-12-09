@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catatan Harian</title>
+<meta name="claude:search" content="Halaman catatan harian bergaya kartu catatan. Satu kotak per hari berisi judul, tanggal, tulisan, dan foto opsional. Hanya bisa dilihat.">
+<style>
+:root{--bg:#f6f1ec;--card:#fffdfa;--ink:#2b2522;--mute:#8a7d75;--line:#e6dcd3;--accent:#c2476a}
+@media (prefers-color-scheme:dark){:root{--bg:#171415;--card:#232022;--ink:#f1eae6;--mute:#a09390;--line:#37312f;--accent:#f08aa8}}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+header{max-width:1000px;margin:0 auto;padding:40px 18px 12px}
+h1{margin:0;font-family:"Fraunces",Georgia,serif;font-size:clamp(28px,6vw,40px);font-weight:600}
+header p{margin:6px 0 0;color:var(--mute)}
+main{max-width:1000px;margin:0 auto;padding:12px 14px 60px;columns:2 300px;column-gap:14px}
+.card{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:18px;margin:0 0 14px;overflow:hidden}
+.card img{display:block;width:100%;height:auto}
+.body{padding:16px 18px 18px}
+.date{font-size:13px;color:var(--accent);font-weight:700;margin:0 0 4px}
+.card h2{margin:0 0 8px;font-family:"Fraunces",Georgia,serif;font-size:21px;line-height:1.25}
+.card p.t{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>Catatan Harian</h1>
+  <p id="count"></p>
+</header>
+<main id="list"></main>
+<script src="entries.js"></script>
+<script>
+(function(){
+  var list=document.getElementById('list');
+  var items=(typeof ENTRIES!=='undefined'?ENTRIES:[]).slice().sort(function(a,b){return a.date<b.date?1:-1});
+  document.getElementById('count').textContent=items.length+' hari tercatat';
+  if(!items.length){list.innerHTML='<p class="empty">Belum ada cerita.</p>';return}
+  function fmt(d){var x=new Date(d+'T00:00:00');return isNaN(x)?d:x.toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+  items.forEach(function(e){
+    var c=document.createElement('article');c.className='card';
+    if(e.photo){var i=document.createElement('img');i.src=e.photo;i.alt=e.title||'';i.loading='lazy';c.appendChild(i)}
+    var b=document.createElement('div');b.className='body';
+    var d=document.createElement('p');d.className='date';d.textContent=fmt(e.date);
+    var h=document.createElement('h2');h.textContent=e.title||'';
+    var t=document.createElement('p');t.className='t';t.textContent=e.text||'';
+    b.append(d,h,t);c.appendChild(b);list.appendChild(c);
+  });
+})();
+</script>
+</body>
+</html>
