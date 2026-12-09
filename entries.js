@@ -1,12 +1,8 @@
-// ✏️ TAMBAH / EDIT CERITA DI SINI
-// 1 kotak = 1 hari. Copy satu blok { ... }, taruh paling atas, lalu isi.
-// date  : format TAHUN-BULAN-TANGGAL (contoh 2026-12-09)
-// photo : opsional. Upload foto ke folder "foto", tulis "foto/namafile.jpg". Kalau gak ada foto, hapus barisnya.
 const ENTRIES = [
   {
     date: "2026-12-09",
     title: "Kedua kali",
-    text: "berasa patah hati lagi. tapi yaa resiko juga yaa. katanya usaha aja, sampe ada di tiktik dimana aku sama kamu bener bener gk bisa bareng. kamu yang minta aku berenti, atau.. orang baru yang minta aku menjauh dari kamu.",
+    text: "berasa patah hati lagi. tapi yaa resiko juga yaa. katanya usaha aja, sampe ada di titik dimana aku sama kamu bener bener gk bisa bareng. kamu yang minta aku berenti, atau.. orang baru yang minta aku menjauh dari kamu.",
   },
   {
     date: "2026-12-08",
@@ -116,7 +112,7 @@ const ENTRIES = [
   {
     date: "2026-11-17",
     title: "Menunggu Sesuatu yang tidak datang",
-    text: "Api yang udah 116 itu akhirnya mati. Jujur liatnya sedih, tapi seidhnya bukan soal api...",
+    text: "Api yang udah 116 itu akhirnya mati. Jujur liatnya sedih, tapi sedihnya bukan soal api...",
   },
   {
     date: "2026-11-16",
