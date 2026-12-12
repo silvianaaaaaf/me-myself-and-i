@@ -2,7 +2,7 @@ const ENTRIES = [
   {
     date: "2026-12-11",
     title: "Gloomy",
-    text: "gatau kenapa hari ini bener bener sedih banget rasanya. bimbang mau stay atau pindah ke luar kota sekalian. it is okay for me?",
+    text: "gatau kenapa hari ini bener bener sedih banget rasanya. bimbang mau stay atau pindah ke luar kota sekalian. it is okay for me? kangen tau... tapi responmu kayak gitu. aku jadi bingung sendiri harus gimana. dikejar takut kamu risih, gk dikejar takut kamu pergi lagi. harus gimana akunya...",
   },
   {
     date: "2026-12-10",
