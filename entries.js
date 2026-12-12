@@ -1,5 +1,10 @@
 const ENTRIES = [
   {
+    date: "2026-12-11",
+    title: "Gloomy",
+    text: "gatau kenapa hari ini bener bener sedih banget rasanya. bimbang mau stay atau pindah ke luar kota sekalian. it is okay for me?",
+  },
+  {
     date: "2026-12-10",
     title: "Belajar lagi",
     text: "Aku sadar, gk semua harus jalan seperti yang aku mau. Sama halnya kamu, yang gk bisa aku paksa buat terus sama aku. Aku belajar ikhlas dan mulai nata hidup lagi. Denger kamu happy ditempat kerja yang baru bikin aku bersyukur dan ikut seneng. Buah dari sabar dan kerja kerasmu selama ini. Doaku buat kamu gk pernah terputus bahkan aku langitkan disepertiga malamku. Kalaupun pada akhirnya tidak menjadi 'kita' lagi, setidaknya aku gk pernah nyesel pernah ngelakuin ini semua buat kamu. Selagi kamu seneng, aman, dan bisa balik kayak kamu yang dulu, aku ikutan seneng, hihihi.",
